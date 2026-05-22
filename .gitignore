@@ -1,0 +1,16 @@
+# Binaries
+bin/
+*.exe
+*.out
+
+# IDE
+.idea/
+
+# Mac
+.DS_Store
+
+# Environment
+.env
+
+# Logs
+*.log
